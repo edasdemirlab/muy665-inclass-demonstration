@@ -122,7 +122,7 @@ my_number <- 530
     if(new_object == 2500){
       print("correct item")
     }else {
-      print("wrong item")
+      print("error")
     }
   }
   
@@ -181,8 +181,8 @@ my_number <- 530
   murders$state[] 
   
   
-  
-  
+#deneme
+
   
   
   
